@@ -10,11 +10,11 @@ Due to the limitations in the linear regression techniques, several machine lear
 
 ### Quantitative Results
 
-K-Nearest Neighbors (KNN) attained a multiple R2 value of approximately ~0.27.
+Random Forest (RF) attained a multiple R^2 value of approximately ~0.34.
 
 Additionally, to ensure results align with events, binary models were run to confirm the robot typically remained stable throughout all of the tests.
 
-Among the binary models, Random Forest (RF) scored the highest with an excellent AUC of ~0.84, although, not perfect. This is likely due to small sensor misreadings, rapid readjustments, etc.
+Among the binary models, Random Forest (RF) scored the highest with a PR-AUC of ~0.108 relative to the baseline -0.461349 positive class ratio. This is likely due to small sensor misreadings and rapid readjustments, but it also shows that there is much more improvement for the models.
 
 However, the binary results are not useful for doing an overall prediction on a robot's instability due to the class imbalance from our data (it is unlikely that the robot ever fell throughout Ou's recordings).
 
