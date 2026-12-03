@@ -10,19 +10,21 @@ Due to the limitations in the linear regression techniques, several machine lear
 
 ### Quantitative Results
 
-Random Forest (RF) attained a multiple R^2 value of approximately ~0.34.
+Random Forest (RF) attained a high mean multiple R^2 value with approximately ~0.36±0.061, but was nearly identical to Ridge and Linear Regression which reached ~0.36±0.053 and ~0.36±0.054.
 
 Additionally, to ensure results align with events, binary models were run to confirm the robot typically remained stable throughout all of the tests.
 
-Among the binary models, Random Forest (RF) scored the highest with a PR-AUC of ~0.108 relative to the baseline -0.461349 positive class ratio. This is likely due to small sensor misreadings and rapid readjustments, but it also shows that there is much more improvement for the models.
+Among the binary models, RF scored the highest with a mean PR-AUC of ~0.109±0.022 relative to the baseline ~0.016 positive class ratio and a mean ROC-AUC of ~0.869. This is likely due to small sensor misreadings and rapid readjustments, but it also shows that there is much more improvement for the models.
 
-However, the binary results are not useful for doing an overall prediction on a robot's instability due to the class imbalance from our data (it is unlikely that the robot ever fell throughout Ou's recordings).
+However, the binary results are not useful for doing an overall prediction on a robot's instability due to the class imbalance from our data (it is unlikely that the robot ever fell throughout Ou's recordings, considering the robot remained stable across ~98.4% of the recordings).
 
 ### Visual Results
 
 ![Regression Model Comparisons](./images/regression_model_output.png)
 
 ![Binary/Classifier Model Comparisons](./images/binary_model_output.png)
+
+Further plots and graphs can also be found in `images/data_plots.pdf`.
 
 ## Setup
 
@@ -32,8 +34,7 @@ In order to run the programs, please download the raw telemetry data and meshes 
 
 ### Telemetry Data and Meshes
 
-1. Open the folders (`motorstate` and `highstate`).
+1. Open the folders (`motorstate`, `highstate`, and `imu`).
 2. Open each environment (`corridor`, `grass`, `indoor`, `parking`, `running`).
-3. Place the `motorstate` and `highstate` folders back into their respective environment directories (e.g., `environments/corridor/`).
-4. Download the `go1_description` mesh files and place them in the `models/go1_description/meshes` directory.
-5. Run each notebook script and continue onto the modeling notebooks.
+3. Place the `motorstate`, `highstate`, and `imu` folders back into their respective environment directories (e.g., `environments/corridor/`).
+4. Run each notebook script and continue onto the modeling notebooks.
