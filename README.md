@@ -26,6 +26,8 @@ However, the binary results are not useful for doing an overall prediction on a 
 
 Further plots and graphs can also be found in `images/data_plots.pdf`.
 
+The interactive dashboard is also available [here](https://nathaniel-designs.github.io/legged-robot-regression-analysis/)
+
 ## Setup
 
 In order to run the programs, please download the raw telemetry data and meshes here:
